@@ -23,7 +23,7 @@
 - ItemAnimation : 아이템 항목이 추가, 삭제되거나 정렬될 때 애니메이션 처리를 할 수 있다.<br>
 
 ### 각 구성 요소의 메소드 기능 및 구현<br>
-![리사이클러뷰](/Users/dongwoo/Desktop/md파일 저장소/RecyclerView/recyclerview.png)
+![리사이클러뷰](./RecyclerView/recyclerview.png)
 그림1. 리사이클러뷰 구성요소 및 구조  (출처 : 
 [https://recipes4dev.tistory.com/154](https://recipes4dev.tistory.com/154))<br><br>
 1. Adapter<br>
@@ -111,7 +111,7 @@ public class RecyclerViewHolder extends RecyclerView.ViewHolder {
 * notifyItemChangerd(int position), notifyItemInserted(int position), notifyItemRemoved(int p	osition)을 ItemAnimator를 통해 특정 아이템에 대한 삽입,삭제,이동 애니메이션을 방생시킨다.<br>
 	
 ### 리사이클러뷰 워크플로우<br>
-![리사이클러뷰](/Users/dongwoo/Desktop/md파일 저장소/RecyclerView/recyclerview_workflow.png)
+![리사이클러뷰](./RecyclerView/recyclerview_workflow.png)
 <br>그림1. 리사이클러뷰 워크플로우 (출처 : 
 [https://recipes4dev.tistory.com/154](https://recipes4dev.tistory.com/154))<br><br>
 1. 메인액티비티에 리사이클러뷰 추가 -> 아이템 뷰 레이아웃 추가 -> 리사이클러뷰 어댑터 구현 -> Getter/Setter 생성(Data)->어댑터(setAdapter), 레이아웃매니저 지정
