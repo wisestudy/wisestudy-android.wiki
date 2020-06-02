@@ -92,23 +92,23 @@
 	* UI를 수정할 떄마다 부르는 findViewById()를 뷰홀더 패턴을 이용해 한번만 호출한다.<br>
 	<pre>
 	<code>
-public class RecyclerViewHolder extends RecyclerView.ViewHolder {
+        public class RecyclerViewHolder extends RecyclerView.ViewHolder {
     		CircleImageView imageView;
     		TextView dateView;
     		TextView titleView;
     		TextView contensView;
 			public RecyclerViewHolder(@NonNull View itemView) {
-        		super(itemView);
-        		imageView = itemView.findViewById(R.id.imageId);
-        		dateView = itemView.findViewById(R.id.dateId);
-        		titleView = itemView.findViewById(R.id.titleId);
-        		contensView = itemView.findViewById(R.id.contentsId);
+        		    super(itemView);
+        		    imageView = itemView.findViewById(R.id.imageId);
+        		    dateView = itemView.findViewById(R.id.dateId);
+        		    titleView = itemView.findViewById(R.id.titleId);
+        		    contensView = itemView.findViewById(R.id.contentsId);
     		}
-}
-</code>
-</pre>
+        }
+	</code>
+	</pre>
 4. ItemAnimator<br>
-* notifyItemChangerd(int position), notifyItemInserted(int position), notifyItemRemoved(int p	osition)을 ItemAnimator를 통해 특정 아이템에 대한 삽입,삭제,이동 애니메이션을 방생시킨다.<br>
+    * notifyItemChangerd(int position), notifyItemInserted(int position), notifyItemRemoved(int p	osition)을 ItemAnimator를 통해 특정 아이템에 대한 삽입,삭제,이동 애니메이션을 방생시킨다.<br>
 	
 ### 리사이클러뷰 워크플로우<br>
 ![리사이클러뷰](https://t1.daumcdn.net/cfile/tistory/99C3A8365C88BD1A2F)<br>
