@@ -1,6 +1,6 @@
 # 리사이클러뷰 란?  
 ----
-사용자가 관리하는 많은 수의 데이터 집합(Data Set)을 개별 아이템 단위로 구성하여 화면에 출력하는 뷰 그룹(ViewGroup)이며, **한 화면에 표시되기 힘든 많은 수의 데이터를 스크롤 가능한 리스트로 표시해주는 ‘위젯’**이다.<br><br>
+사용자가 관리하는 많은 수의 데이터 집합(Data Set)을 개별 아이템 단위로 구성하여 화면에 출력하는 뷰 그룹(ViewGroup)이며, **한 화면에 표시되기 힘든 많은 수의 데이터를 스크롤 가능한 리스트로 표시해주는 ‘위젯’이다.**<br><br>
 
 ### 리사이클러뷰를 선택한 이유
 
@@ -9,10 +9,10 @@
 
 ### 리사이클러뷰의 장점
 
-- 강제적인 ViewHolder의 적용으로 View의 재사용을 가능하게 해준다.<br>
-- 많은 데이터를 리스트 형태로 제공이 가능하다.<br>
-- item에 대한 뷰의 변형이나 애니메이션을 이용할 수 있다.<br>
-- LayoutManager를 통해서 아이템의 배치 방법을 다양하게 적용할 수 있다.<br>
+1. 강제적인 ViewHolder의 적용으로 View의 재사용을 가능하게 해준다.<br>
+2. 많은 데이터를 리스트 형태로 제공이 가능하다.<br>
+3. item에 대한 뷰의 변형이나 애니메이션을 이용할 수 있다.<br>
+4. LayoutManager를 통해서 아이템의 배치 방법을 다양하게 적용할 수 있다.<br>
 
 ### 리사이클러뷰를 위한 구성요소 역할
 - RecyclerView : 사용자 데이터를 리스트 형태로 화면에 표시하는 컨테이너 역할을 한다.
@@ -34,12 +34,12 @@
 	@Override
 	public RecyclerViewHolder onCreateViewHolder(@NonNull ViewGroup parent, 
 	int viewType) {
-			context = parent.Context();
-			inflater = (LayoutInflater)context.getSystemService(Context.LAYOUT_INFLATER_SERVICE);
+	       context = parent.Context();
+		inflater = (LayoutInflater)context.getSystemService(Context.LAYOUT_INFLATER_SERVICE);
         	view = inflater.inflate(R.layout.activity_recyclerview, parent, false);
         	viewHolder = new RecyclerViewHolder(view);	
         	return viewHolder;
-        }
+    }
    </code>
    </pre>
 	* onBindViewHolder(CustomViewHolder holder, int position) : 재활용이 되는 뷰가 호출하여 실행	되는 메소드, 뷰 홀더를 전달하고 어댑터는 position의 데이터를 결합시킨다.<br>
@@ -48,10 +48,10 @@
 	@Override
     public void onBindViewHolder(@NonNull RecyclerViewHolder holder, 
     int position) {
-        		holder.imageView.setImageResource(recyclerDataList.get(position).getImageIndex());
-        		holder.dateView.setText(recyclerDataList.get(position).getDate());
-        		holder.titleView.setText(recyclerDataList.get(position).getTitle());
-        		holder.contensView.setText(recyclerDataList.get(position).getContents());
+        holder.imageView.setImageResource(recyclerDataList.get(position).getImageIndex());
+        holder.dateView.setText(recyclerDataList.get(position).getDate());
+        holder.titleView.setText(recyclerDataList.get(position).getTitle());
+        holder.contensView.setText(recyclerDataList.get(position).getContents());
     }
    </code>
    </pre>
@@ -60,7 +60,7 @@
 	<code>
 	@Override
     public int getItemCount() {
-        	return recyclerDataList.size();
+        return recyclerDataList.size();
     }
     </code>
     </pre>
@@ -73,18 +73,18 @@
 	<code>
 	@Override
     public class MainAcitivity extends AppcompatActivity {
-   		 	private RecyclerView recyclerView;
-    		private LinearLayoutManager manager;
-    		// 코드계속	...
-		    @Override
-		    protected void onCreate(Bundle savedInstanceState){
-		   	 		super.onCreate(savedInstanceState);
-		        	setContentView(R.layout.activity_main);
-		       		 // 코드계속...
-		        	recyclerView = findViewById(R.id.recyclerViewId);
-		        	manager = new LinearLayoutManager(this,LinearLayoutManager.VERTICAL,false);
-		        	 //... 코드계속		
-		    }
+   	private RecyclerView recyclerView;
+    	private LinearLayoutManager manager;
+    	// 코드계속...
+           @Override
+	    	protected void onCreate(Bundle savedInstanceState){
+		    	super.onCreate(savedInstanceState);
+		    	setContentView(R.layout.activity_main);
+		    	// 코드계속...
+		    	recyclerView = findViewById(R.id.recyclerViewId);
+		    	manager = new LinearLayoutManager(this,LinearLayoutManager.VERTICAL,false);
+		    	//... 코드계속		
+	    	}
 	}
     </code>
     </pre>
