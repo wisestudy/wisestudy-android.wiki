@@ -17,5 +17,6 @@ Retrofit의 역할은 client / server 패턴에서 client가 server와 HTTP 통�
 3. 그 결과 Http Client 방식을 가지고 API를 사용할 때 유지, 보수가 힘듬   
 4. HttpUrlConnection 등장   
 5. HttpUrlConnection을 이용해 server와 통신할 때, 그 이외에 Connection 연결, input/output stream을 직접 생성 및 할당 작업을 반복해야하는 번거로움이 존재하면서 통신을 위해서는 너무 많은 노력이 필요하다는 문제를 인식   
-6. 이러한 문제를 해결하고 도움을 주기 위해 나온 라이브러리가 OkHttp 방식이였다. OkHttp는 Asynctask와 함께 사용해야 했기 때문에 비교적 속도 저하라는 이슈를 가지고 있었고, 그 외에도 문제들을 해결하기 위해 자체적으로 비동기 처리를 할 수 있는 Retrofit이 등장하게 되었다.     
-(여기서 알아둬야 할 것은 OkHttp 방식을 베이스로 Retrofit이 생긴 것)
+6. 이러한 문제를 해결하고 도움을 주기 위해 나온 라이브러리가 OkHttp 방식이 등장   
+7. OkHttp는 Asynctask와 함께 사용해야 했기 때문에 비교적 속도 저하라는 이슈를 가지고 있었고, 그 외에도 문제 발생   
+8. 이런 문제를 해결하기 위해 자체적으로 비동기 처리를 할 수 있는 Retrofit이 등장하게 되었다.(여기서 알아둬야 할 것은 OkHttp 방식을 베이스로 Retrofit이 생긴 것)
