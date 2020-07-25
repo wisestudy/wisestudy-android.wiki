@@ -42,5 +42,5 @@ Retrofit의 역할은 client / server 패턴에서 client가 server와 HTTP 통�
 ***
    
 ### GIT 주소 참조   
-서비스 계층을 사용해서 약간 다를 수 있습니다.
+서비스 계층을 사용해서 약간 다를 수 있습니다.   
 https://github.com/leewoongi/How-to-Use-Retrofit
